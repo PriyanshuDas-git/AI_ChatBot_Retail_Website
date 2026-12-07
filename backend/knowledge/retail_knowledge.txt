@@ -1,0 +1,73 @@
+
+RETAIL STORE - CUSTOMER SUPPORT KNOWLEDGE
+
+1. GENERAL INFORMATION
+This is a sample online retail store selling electronics,
+clothing, home and kitchen products, books, and accessories.
+
+Customers can browse products by category, search by product
+name, and place orders through the website.
+
+2. ORDER INFORMATION
+Customers can check their order status using their order details.
+
+Possible order statuses:
+- PENDING: The order has been created but not yet confirmed.
+- CONFIRMED: The order has been confirmed.
+- PROCESSING: The order is being prepared.
+- SHIPPED: The order has been dispatched.
+- DELIVERED: The order has reached the customer.
+- CANCELLED: The order has been cancelled.
+
+3. DELIVERY POLICY
+Standard delivery usually takes 3-5 business days.
+Delivery time may vary depending on the customer's location.
+Customers can check their order status to track progress.
+
+4. PAYMENT INFORMATION
+The store supports:
+- Credit and debit cards
+- UPI
+- Cash on Delivery
+- Net banking
+
+Payment statuses:
+- PENDING: Payment is awaiting confirmation.
+- COMPLETED: Payment was successful.
+- FAILED: Payment was unsuccessful.
+- REFUNDED: Payment has been refunded.
+
+5. RETURN POLICY
+Customers can request a return for an eligible order.
+They should provide a reason for requesting the return.
+
+Return statuses:
+- REQUESTED: Return request submitted.
+- APPROVED: Return request approved.
+- REJECTED: Return request rejected.
+- COMPLETED: Return process completed.
+
+6. CANCELLATION POLICY
+Customers can request cancellation before an order is
+dispatched. Cancellation requests are subject to order status.
+
+Cancellation statuses:
+- REQUESTED: Cancellation request submitted.
+- APPROVED: Cancellation approved.
+- REJECTED: Cancellation rejected.
+- COMPLETED: Cancellation completed.
+
+7. PRODUCT INFORMATION
+The store sells products across five categories:
+Electronics, Clothing, Home & Kitchen, Books, and Accessories.
+
+Product prices and stock availability should always be
+retrieved from the live product database rather than this document.
+
+8. CUSTOMER SUPPORT
+For questions about specific orders, returns, payments,
+or cancellations, the chatbot should retrieve information
+from the database.
+
+For general questions about store policies and services,
+the chatbot can use this knowledge document.
